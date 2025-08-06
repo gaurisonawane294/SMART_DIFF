@@ -1,0 +1,19 @@
+An API (Application Programming Interface) is a set of rules and protocols that allows one software
+application to interact with another. Think of it as a bridge that lets different programs talk to each
+other without knowing how they're built internally.
+Example (Real World Analogy):
+Imagine you're at a restaurant:
+• You (the user) look at the menu (API) to see what you can order.
+• You place your order with the waiter (the API).
+• The waiter takes your order to the kitchen (the system) and brings back the food (the
+data/result).
+You don't need to know how the kitchen works—you just use the API (waiter) to get what you need.
+In Tech Terms:
+• A weather app on your phone uses a weather API to get current temperature data from a
+server.
+• A payment gateway uses APIs to interact with banks for transactions.
+• Google Maps API lets developers show maps and routes in their apps.
+Types of APIs:
+1. REST API – uses HTTP methods (GET, POST, PUT, DELETE) and is common in web apps.
+2. SOAP API – uses XML and is more strict; often used in enterprise environments.
+3. GraphQL API – lets the client specify exactly what data it needs.

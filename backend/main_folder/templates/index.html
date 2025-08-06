@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>File Comparator</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>AI File Comparator</h1>
+    <form method="POST" action="/compare" enctype="multipart/form-data">
+      <label>Upload File 1:</label>
+      <input type="file" name="file1" required><br><br>
+      <label>Upload File 2:</label>
+      <input type="file" name="file2" required><br><br>
+      <button type="submit">Compare</button>
+    </form>
+    {% if result %}
+    <h2>Comparison Result:</h2>
+    <pre>{{ result }}</pre>
+    {% endif %}
+  </div>
+</body>
+</html>

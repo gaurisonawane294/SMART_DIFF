@@ -1,0 +1,8 @@
+flask
+python-docx
+openpyxl
+python-dotenv
+PyPDF2
+requests
+Pillow
+numpy
