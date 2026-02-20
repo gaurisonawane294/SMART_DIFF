@@ -1,15 +1,11 @@
-Here are the key similarities and differences between the two documents:
+Here are the key similarities and differences between the two documents in bullet points:
 
-**Similarities:**
+Similarities:
+* Both documents mention the names Aditi, Gauri, Divya, Prachi, and Sanvi.
+* The names in both documents appear to be a list of students or individuals.
 
-* Both documents define an API as a set of rules or protocols that enable communication between different software applications.
-* Both use the restaurant analogy to explain how an API works, with the waiter acting as an intermediary between the customer (user) and the kitchen (server).
-* Both documents emphasize that an API allows different systems to interact with each other without needing to know the internal workings of the other system.
-
-**Differences:**
-
-* Document 1 is more concise and focuses on explaining the concept of an API, while Document 2 provides more details and examples of how APIs are used in different scenarios.
-* Document 2 provides specific examples of APIs in use, such as weather apps, payment gateways, and Google Maps, while Document 1 only mentions searching for a course on a website.
-* Document 2 explains the different types of APIs (REST, SOAP, GraphQL), while Document 1 does not mention these.
-* Document 2 uses more technical terms, such as "HTTP methods" and "XML", while Document 1 uses more general language.
-* The tone of Document 1 is more conversational and informal, while Document 2 is more formal and instructional.
+Differences:
+* Document 1 includes branches or departments (Computer, IT, ENTC, Mechanical, Civil) associated with each name, while Document 2 does not.
+* Document 2 includes a "roll no" column with corresponding numbers (1-5) for each name, while Document 1 does not.
+* The format and structure of the two documents are different, with Document 1 being a simple list and Document 2 being a table-like format with columns.
+* Document 1 does not have a clear or organized structure, while Document 2 has a more organized and tabular format.

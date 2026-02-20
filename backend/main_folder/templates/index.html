@@ -6,7 +6,7 @@
 </head>
 <body>
   <div class="container">
-    <h1>AI File Comparator</h1>
+    <h1>SmartDiff- AI Powered File Comparator</h1>
     <form method="POST" action="/compare" enctype="multipart/form-data">
       <label>Upload File 1:</label>
       <input type="file" name="file1" required><br><br>
@@ -14,9 +14,18 @@
       <input type="file" name="file2" required><br><br>
       <button type="submit">Compare</button>
     </form>
-    {% if result %}
+    <!-- {% if result %}
     <h2>Comparison Result:</h2>
     <pre>{{ result }}</pre>
+    {% endif %} -->
+
+    {% if result %}
+        <h2>Comparison Result:</h2>
+        <pre>{{ result }}</pre>
+
+        <h3>Download Report:</h3>
+        <a href="/download/txt" class="btn">Download as TXT</a>
+        <a href="/download/pdf" class="btn">Download as PDF</a>
     {% endif %}
   </div>
 </body>
