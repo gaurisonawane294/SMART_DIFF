@@ -6,3 +6,9 @@ PyPDF2
 requests
 Pillow
 numpy
+# product compariosn extract article text
+beautifulsoup4  
+#URl comparison read PDF from URL
+pymupdf
+newspaper3k
+lxml_html_clean

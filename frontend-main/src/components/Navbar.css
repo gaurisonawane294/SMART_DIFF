@@ -1,0 +1,115 @@
+/* NAVBAR */
+.custom-navbar {
+  background: linear-gradient(135deg, #1e293b 0%, #334155 50%);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 4px 30px rgba(0,0,0,0.1);
+  height: 60px;              /* fixed height for perfect alignment */
+  display: flex;
+  align-items: center;
+}
+/* remove bootstrap default spacing */
+.navbar-brand {
+  margin: 0 !important;
+  padding: 0 !important;
+}
+/* BRAND CONTAINER (logo + text behave as one unit) */
+.brand-container {
+  display: flex;
+  align-items: center;
+  /* gap : 1px; */
+  /* line-height: 1; */
+}
+
+/* LOGO */
+.navbar-logo {
+  height: 40px;               /* perfect visual balance */
+  width: auto;
+  display: block;
+ /* margin-right: 6px;           tiny spacing */
+  filter: drop-shadow(0 4px 10px rgba(0,0,0,0.35));
+    /* margin-right: 2px;  */
+  transition: transform 0.25s ease;
+   margin-right: -2px;  
+   /* margin: 10px; 
+   margin-top: 10px; */
+}
+
+.navbar-logo:hover {
+  transform: scale(1.04);
+}
+
+/* BRAND TEXT */
+/* .brand-text {
+  font-size: 24px;            /* match logo visual height */
+  /* font-weight: 700;
+  letter-spacing: 0.5px;
+   margin-left: 0px;  /* remove any gap 
+  line-height: 1;
+   display: inline-block;
+    transform: skewX(-6deg);  */
+  /* margin: 0;
+  padding: 0; */
+  /* background: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+    text-shadow: 0 0 12px rgba(139, 92, 246, 0.4);
+
+}  */
+.brand-text {
+  font-size: 24px;       /* adjust for navbar */
+  font-weight: 800;
+  margin: 0;
+  margin-left: 20px;
+  line-height: 1.2;
+  color: #fff;           /* normal text */
+}
+
+.gradient-text {
+  background: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* .brand-text {
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  margin-left: 0px;
+  line-height: 1;
+  display: inline-block; */
+
+  /* ❌ REMOVE THIS */
+  /* transform: skewX(-6deg); */
+
+  /* background: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  /* text-shadow: 0 0 12px rgba(139, 92, 246, 0.4); 
+} */
+
+.brand-container:hover .navbar-logo {
+  transform: rotate(-5deg) scale(1.05);
+}
+
+.brand-container:hover .brand-text {
+  letter-spacing: 1px;
+}
+
+/* NAV LINKS */
+.nav-custom {
+  font-weight: 500;
+  margin-left: 12px;
+}
+.navbar .container {
+  padding-left: 8px;
+  padding-right: 8px;
+}
+/* BUTTON */
+.get-started-btn {
+  background: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 100%);
+  border: none;
+  border-radius: 25px;
+  padding: 8px 22px;
+  font-weight: 600;
+  color: white;
+}

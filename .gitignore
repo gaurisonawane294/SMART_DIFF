@@ -1,0 +1,18 @@
+# Python environment
+venv/
+**/__pycache__/
+*.pyc
+
+# API keys
+.env
+**/.env
+
+# Generated reports
+backend/main_folder/reports/*
+
+# Uploaded files
+backend/uploads/*
+uploads/*
+
+# Frontend dependencies
+**/node_modules/
